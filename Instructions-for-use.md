@@ -15,7 +15,7 @@ Version 1.2.0.4
 * Open the patient, and pull in the structure set you wish to create optimization / derivative structures for.
 * Start the script from the script menu, or your key in your selected keyboard shortcut. This will launch the OptiMate interface.  Verify that the current structure set is correct.
 * Select a template.  Once one is selected, the list of structures to generate will automatically populate in the main window as shown below:
-
+![OptiMate after loading a template](https://github.com/NickChng/OptiMate/blob/master/wiki/Optimate_main.png)
 * Review the structure IDs in the Auto Structure column.  These are the names of the structures that will be created in the structure set when OptiMate runs.  
   * Each structure has a series of operators that are sequentially applied to create the final result.  
   * Some operators have an associated Target structure, which is the Eclipse structure that the operator acts on.  
