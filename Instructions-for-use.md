@@ -5,35 +5,33 @@ Version 1.2.0.4
 <i>Instructions for using the script</i>
 		
 ## Table of Contents
-1.	Setting up the script
+1.	Selecting a template
 2.	Using the script
 3.	Modifying structures and operations
 4.	Template administration
 	
 ## Instructions for use
- 
 ### Selecting a template
 * Open the patient, and pull in the structure set you wish to create optimization / derivative structures for.
 * Start the script from the script menu, or your key in your selected keyboard shortcut. This will launch the OptiMate interface.  Verify that the current structure set is correct.
- 
 * Select a template.  Once one is selected, the list of structures to generate will automatically populate in the main window as shown below:
- 
+
 * Review the structure IDs in the Auto Structure column.  These are the names of the structures that will be created in the structure set when OptiMate runs.  
-* Each structure has a series of operators that are sequentially applied to create the final result.
-  * Some operators have an associated Target structure, which is the Eclipse structure that the operator acts on. 
-  * The Target structure is automatically set if the template finds a matching structure in the active structure set. If not, the user will need to identify the correct one (or remove the operation) before the script will run. Removing operations is discussed further on.
-  * Note that a “target” in this context does not necessarily mean a clinical target like a PTV or GTV, it can be any structure.
+  * Each structure has a series of operators that are sequentially applied to create the final result.  
+  * Some operators have an associated Target structure, which is the Eclipse structure that the operator acts on.  
+  * The Target structure is automatically set if the template finds a matching structure in the active structure set. If not, the user will need to identify the correct one (or remove the operation) before the script will run. Removing operations is discussed further on.  
+  * Note that a “target” in this context does not necessarily mean a clinical target like a PTV or GTV, it can be any structure.  
     * There are six supported operators, which act cumulatively such that each acts on the result of the previous operation
-      * Copy : This is always the first operator, and makes a copy of the Target structure.
-      * And : This returns the overlap with the Target structure.
-      * Or : This returns the union or sum with Target structure.
-      * Crop : This crops the result back from the Target structure. This operator has two parameters
-        * Additional crop margin (mm) : Used to increase the stand-off from the cropped structure
-        * Internal crop : This crops back into the interior of the Target structure. Typically used where the Target is the external or body structure (e.g. trim PTV back from the skin).
-      * Margin : This applies a margin.  This structure has six parameters that allow for asymmetric margins:
+      * **Copy** : This is always the first operator, and makes a copy of the Target structure.  
+      * **And** : This returns the overlap with the Target structure.  
+      * **Or** : This returns the union or sum with Target structure.  
+      * **Crop** : This crops the result back from the Target structure. This operator has two parameters:  
+        * Additional crop margin (mm) : Used to increase the stand-off from the cropped structure.    
+        * Internal crop : This crops back into the interior of the Target structure. Typically used where the Target is the external or body structure (e.g. trim PTV back from the skin).  
+      * **Margin** : This applies a margin.  This structure has six parameters that allow for asymmetric margins:
         * A blank entry defaults to the value of the Uniform/Right margin! Enter zero if a zero margin is desired.
       * There is no limit to the number of operations, but there must be at least one (the copy instruction)
-      * The High Resolution box can be clicked to ensure the output is a high resolution structure
+      * The **High Resolution** box can be clicked to ensure the output is a high resolution structure
         * Note that leaving this box unchecked does not guarantee a standard resolution structure, as the structure will automatically be converted to high resolution if any of its operations target a high resolution structure.
 
 ### Starting the script
