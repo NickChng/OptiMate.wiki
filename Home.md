@@ -1,4 +1,4 @@
-# Optimate 
+# OptiMate 
 
 _Short abstract from COMP 2022 posted below_
 
