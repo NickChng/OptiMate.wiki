@@ -4,6 +4,8 @@ _Short abstract from COMP 2022 posted below_
 
 _For help using the script, please see Instructions For Use_
 
+**By Nick Chng, Kim Lawyer, Taran Braich and Lindsey Baker**
+
 ## Purpose
 
 OptiMate is a Varian Eclipse script that automates the creation of planning and optimization structures like PTVs, PRVs, shells and overlap regions.  The primary goal of this quality improvement project is to improve planning efficiency and quality by reducing clicks and the associated opportunity for random human error. OptiMate is free to use and modify.
