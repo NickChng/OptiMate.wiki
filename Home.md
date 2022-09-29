@@ -14,6 +14,7 @@ OptiMate is launched from Eclipse once primary contours (CTVs, OARs) have been c
 
 ## Results
 Head & Neck, Prostate, Brain, Lung, and Gyne templates were created for two centres within our institution.  All automatically generated structures were within 1% of the volume of the corresponding structure in the clinical benchmark, differences being primarily associated with differences in the use of low- vs high-resolution segments. The script was measured to take 5-15 seconds, depending on the number of generated structures. Based on a survey of dosimetrists, the script results in a reduction in planning time of approximately 15-30 minutes per case for an experienced planner. 
-Conclusions
+
+## Conclusions
 Automation of this task represented a significant time-savings in our clinical workflows. Future research will look at whether the tool reduces errors in settings like clinical trials in which stringent but unfamiliar contouring requirements may lead to manual errors.
  
