@@ -2,7 +2,7 @@
 
 _Short abstract from COMP 2022 posted below_
 
-_For help using the script, please see Instructions For Use and Template Examples pages_
+_For help using the script, please see Instructions For Use_
 
 ## Purpose
 
