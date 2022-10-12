@@ -43,12 +43,17 @@ When you are ready, the Generate Structures button in the bottom right corner wi
 
 ### Modifying structures and operations
 * It may be necessary or desirable to make ad-hoc changes to the template.  This can be to introduce additional structures, or to adapt the template to the individual patient.
-* No changes made in the OptiMate interface are permanent. If you make a mistake, the oringal template can be recovered by switching between templates or clicking the Reload Templates button.In general, inputs with errors are displayed in orange or red. They are usually due to the absence of template Target structures in the active structure set.
-* Changing an operation: Operators can be changed using a pull-down menu
-* Removing an operation: To remove an operation, click the “X” to the right of the operator selector as shown on the right. This may be necessary if the template calls for an operation where the Target is not defined (like an un-contoured OAR)
-* Removing a structure:  To remove a structure entirely, click the  “X” in the to the top right of the structure Id. 
-* Adding an operation: If an additional operation needs to be inserted, this can be done by clicking the “…” button above the instruction where the insertion is desired:
-* Adding a structure: Ad-hoc structures can be added by clicking the “+” button in the Auto Structure header. Operations can then be added as described above.
+* No changes made in the OptiMate interface are permanent. If you make a mistake, the original template can be recovered by switching between templates or clicking the Reload Templates button.In general, inputs with errors are displayed in orange or red. They are usually due to the absence of template Target structures in the active structure set.
+* Changing an operation: 
+  * Operators can be changed using a pull-down menu
+* Removing an operation: 
+  * To remove an operation, click the “X” to the right of the operator selector as shown on the right. This may be necessary if the template calls for an operation where the Target is not defined (like an un-contoured OAR)
+* Removing a structure:  
+  * To remove a structure entirely, click the  “X” in the to the top left of the structure Id. 
+* Adding an operation: 
+  * If an additional operation needs to be inserted, this can be done by clicking the “…” button above the instruction where the insertion is desired:
+* Adding a structure: 
+  * Ad-hoc structures can be added by clicking the “+” button in the "Auto Structure" column header. Operations can then be added as described above.
 
 
 ### Template Administration
@@ -56,9 +61,9 @@ When you are ready, the Generate Structures button in the bottom right corner wi
 * XML files can be edited with notepad, but a proper XML editor (such as Notepad++ or Visual Studio Code) is recommended
 
 ### XML Schema / Description
-_Note: An XSD schema file is available on request_
+_Note: An XSD schema file is available in the Schema directory of the repository_
 * OptiMateProtocol
-* This is the main element.  There is one of these for each template/protocol
+  * This is the main element.  There is one of these for each template/protocol
 * Editable Attributes
   * ProtocolDisplayName : The name of the protocol that will be displayed in the GUI.
 * OptiStructures
