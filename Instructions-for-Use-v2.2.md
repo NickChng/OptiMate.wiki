@@ -96,7 +96,7 @@ Version 2.2
 * XML files can be edited with notepad, but a proper XML editor (such as Notepad++ or Visual Studio Code) is recommended
 * An OptimateConfig.xml is needed to point to the directories of the Public access Protocol folders and private user folders. 
 
-### XML Schema / Description
+#### XML Schema / Description
 _Note: An XSD schema file is available in the Schema directory of the repository_
 * OptiMateProtocol
   * This is the main element.  There is one of these for each template/protocol
